@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HamburgueriaZ.MainPage"
+             Title="HamburgueriaZ">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image 
+                Source="hamburgueria.jpg" 
+                MaximumHeightRequest="300"/>
+            
+            <Label FontSize="Large" Text="Faça seu pedido!"/>
+            <!-- Customer name-->
+            <Entry 
+                Placeholder="Nome"
+                x:Name="txtCustomer"
+                FontSize="Medium"/>
+
+            <StackLayout Spacing="5">
+
+                <!-- decorations -->
+                <HorizontalStackLayout>
+                    <CheckBox 
+                        Style="{StaticResource chkPrimary}"
+                        x:Name="hasBacon"
+                        CheckedChanged="CheckedChanged"/>
+                    <Label 
+                        Text="Bacon" 
+                        VerticalOptions="Center"/>        
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+                    <CheckBox 
+                        Style="{StaticResource chkPrimary}"
+                        x:Name="hasCheese"
+                        CheckedChanged="CheckedChanged"/>
+                    <Label 
+                        Text="Queijo" 
+                        VerticalOptions="Center">
+                    </Label>
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+                    <CheckBox 
+                        Style="{StaticResource chkPrimary}"
+                        x:Name="hasOnion"
+                        CheckedChanged="CheckedChanged"/>
+                    <Label 
+                        Text="Cebola" 
+                        VerticalOptions="Center"/>
+                </HorizontalStackLayout>
+
+                <!--Quantity of Hamburguers-->
+                <Label Text="Quantidade"/>
+                <HorizontalStackLayout Spacing="10" >
+                    <Button 
+                        Text="-" 
+                        x:Name="bttMinus" 
+                        FontSize="Medium" 
+                        Clicked="bttMinus_Clicked"
+                        Style="{StaticResource bttPrimary}"
+                        Padding="0"/>
+                    <Label  
+                        Text="1" 
+                        x:Name="lblQuantity"
+                        FontSize="Medium" 
+                        VerticalOptions="Center"/>
+                    <Button 
+                        Style="{StaticResource bttPrimary}"
+                        Text="+" 
+                        x:Name="bttPlus"
+                        FontSize="Medium" 
+                        Clicked="bttPlus_Clicked"
+                        Padding="0"/>
+                </HorizontalStackLayout>
+
+            </StackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <!-- Price of the order -->
+                <Label 
+                    FontSize="Small" 
+                    Text="Resumo do pedido"/>
+                <Label 
+                    Text="R$ 0" 
+                    x:Name="lblPrice"></Label>
+                <Button 
+                    Style="{StaticResource bttSecondary}"
+                    Text="FAZER PEDIDO" 
+                    x:Name="bttFinishOrder" 
+                    Clicked="bttFinishOrder_Clicked"
+                    WidthRequest="150" 
+                    HorizontalOptions="Start"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

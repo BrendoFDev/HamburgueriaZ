@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HamburgueriaZ.OrderResumePage"
+             Title="Resumo do pedido">
+    <VerticalStackLayout Margin="10" Padding="5">
+        <HorizontalStackLayout>
+            <Label Text="Cliente:" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblCustomer" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <Label Text="Tem Bacon?" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblBacon" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+        <HorizontalStackLayout>
+            <Label Text="Tem Queijo?" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblCheese" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+        <HorizontalStackLayout>
+            <Label Text="Tem Cebola?" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblOnion" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+        <HorizontalStackLayout>
+            <Label Text="Quantidade:" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblQuantity" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <Label Text="Preço:" Style="{StaticResource labelPrimary}"/>
+            <Label x:Name="lblPrice" Style="{StaticResource labelPrimary}"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Spacing="10">
+            <Button 
+            x:Name="Back"
+            HorizontalOptions="Start"
+            Clicked="Back_Clicked"
+            Style="{StaticResource bttSecondary}"
+            WidthRequest="150" 
+            Text="Voltar"/>
+            
+            <Button 
+            x:Name="SendOrder"
+            HorizontalOptions="Start"
+            Clicked="SendOrder_Clicked"
+            Style="{StaticResource bttSecondary}"
+            WidthRequest="150" 
+            Text="Enviar Pedido"/>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
